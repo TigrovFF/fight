@@ -25,6 +25,17 @@ public:
         cout << "Текущее здоровье : " << health << endl;
         cout << "Урон: " << damage << endl;
     }
+    void takeDamage(int valDamage) {
+        health -= valDamage;
+        if (health <= 0) health = 0;
+    }
+    bool isAlive() {
+        return health > 0;
+    }
+
+    void attack() {
+        cout << Name << " нанес" << damage << endl;
+    }
 };
 
 int main() {
